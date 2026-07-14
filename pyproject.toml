@@ -1,0 +1,22 @@
+[project]
+name = "hermes-leads"
+version = "0.1.0"
+description = "Simple Hermes Lead Generation Agent"
+requires-python = ">=3.12"
+
+dependencies = [
+    "scrapy",
+    "playwright",
+    "beautifulsoup4",
+    "lxml",
+    "httpx",
+    "pandas",
+    "phonenumbers",
+    "email-validator",
+    "loguru",
+    "pydantic",
+    "typer"
+]
+
+[tool.scrapy]
+settings = "scraper.settings"
